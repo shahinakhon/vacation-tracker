@@ -1,28 +1,172 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vacation Tracker</title>
+    <title>BonVoyage | Vacation Tracker</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e8f3f5, #f5f7fa);
+            color: #263746;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+        }
+
+        .container {
+            background: #ffffff;
+            max-width: 650px;
+            width: 100%;
+            padding: 50px 40px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+        }
+
+        .logo {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #176b70;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #82909a;
+            margin-bottom: 30px;
+        }
+
+        .description {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #536471;
+            margin-bottom: 30px;
+        }
+
+        .features {
+            text-align: left;
+            background: #f3f8f8;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 35px;
+        }
+
+        .features h2 {
+            font-size: 19px;
+            color: #176b70;
+            margin-bottom: 15px;
+        }
+
+        .features ul {
+            list-style: none;
+        }
+
+        .features li {
+            margin: 12px 0;
+            color: #536471;
+            font-size: 15px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #176b70;
+            color: white;
+            text-decoration: none;
+            padding: 15px 32px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .download-btn:hover {
+            background: #105357;
+            transform: translateY(-2px);
+        }
+
+        .download-note {
+            font-size: 13px;
+            color: #82909a;
+            margin-top: 15px;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 13px;
+            color: #a0aab2;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 35px 22px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Welcome to Vacation Tracker!</h1>
 
-    <p>
-        Vacation Tracker is an Android application designed to help
-        users organize and manage their vacations in one convenient
-        location. Users can create, update, and delete vacation
-        records, manage excursions, set important date notifications,
-        and easily share vacation information.
-    </p>
+    <main class="container">
 
-    <h2>Download the Application</h2>
+        <div class="logo">✈️</div>
 
-    <p>
-        <a href="YOUR_APK_URL_HERE" download>
-            Download Vacation Tracker APK
+        <h1>BonVoyage</h1>
+
+        <p class="subtitle">Your Personal Vacation Tracker</p>
+
+        <p class="description">
+            Plan, organize, and manage your vacations with ease.
+            BonVoyage is an Android application designed to keep
+            all your travel information in one convenient place.
+            Manage vacation details, organize excursions, set
+            important date reminders, and share your travel plans.
+        </p>
+
+        <section class="features">
+            <h2>Application Features</h2>
+
+            <ul>
+                <li>✓ Create, edit, and delete vacation records</li>
+                <li>✓ Organize and manage vacation excursions</li>
+                <li>✓ Set notifications for important travel dates</li>
+                <li>✓ Validate vacation and excursion dates</li>
+                <li>✓ Share vacation information with others</li>
+                <li>✓ Customize vacation backgrounds</li>
+            </ul>
+        </section>
+
+        <a href="vacationTracker.apk" class="download-btn" download>
+            Download Android App
         </a>
-    </p>
+
+        <p class="download-note">
+            Android APK installation file
+        </p>
+
+        <footer>
+            BonVoyage Vacation Tracker | Android Application
+        </footer>
+
+    </main>
 
 </body>
 </html>
